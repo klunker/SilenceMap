@@ -1,0 +1,9 @@
+{
+  "name": "SilenceMap - Urban Sound Ecology",
+  "description": "A Zen navigation app to find quiet routes and measure urban noise levels using Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
